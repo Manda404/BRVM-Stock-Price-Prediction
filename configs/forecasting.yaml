@@ -1,0 +1,28 @@
+# Paramètres de référence ; les essais de l'interface sont exportés avec chaque run.
+split:
+  validation_fraction: 0.20
+  test_fraction: 0.20
+arima:
+  p: 1
+  d: 1
+  q: 1
+  max_iterations: 300
+holt:
+  damping: 0.95
+theta:
+  coefficient: 2.0
+catboost:
+  lags: 10
+  iterations: 100
+  learning_rate: 0.05
+  depth: 4
+  l2_leaf_reg: 3.0
+chronos:
+  model_id: amazon/chronos-bolt-tiny
+  enabled: true
+  context_length: 256
+  # Révision publique figée pour rendre le choix des poids reproductible.
+  revision: a0e552de83495b5c28c14c71c374f3e33280b340
+forecast:
+  future_steps: 10
+  seed: 42

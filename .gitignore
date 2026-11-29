@@ -1,0 +1,57 @@
+# Environnements Python
+.venv/
+venv/
+env/
+
+# Fichiers Python générés
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Caches et rapports des outils de développement
+.cache/
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.ipynb_checkpoints/
+
+# Secrets et configuration locale sensible
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Résultats, poids téléchargés et sauvegardes locales
+/artifacts/
+catboost_info/
+version/
+
+# Journaux et fichiers temporaires
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Fichiers du système
+.DS_Store
+Thumbs.db
+
+# Journaux applicatifs et archives de rotation
+logs/
+
+# Outils et identifiants locaux
+/.agents/
+/.claude/
+/.codex/
+/.aws/
+.netrc
+*.pem
+*.key
+*.p12
+*.pfx

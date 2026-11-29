@@ -1,0 +1,9 @@
+# Configuration du journal applicatif, relative à la racine du projet.
+path: logs/BRVM-Stock-Price-Prediction.log
+level: DEBUG
+rotation: 10 MB
+retention: 14 days
+compression: gz
+timezone: Africa/Douala
+console: true
+intercept_standard_logging: true

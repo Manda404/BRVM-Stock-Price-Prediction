@@ -1,0 +1,13 @@
+# Chemins relatifs à la racine du projet, indépendants du dossier de lancement.
+data:
+  path: data/coris-bank.csv
+  separator: ";"
+  encoding: utf-8-sig
+  date_column: DateTime
+  price_column: CORIS BANK (FCFA)
+  volume_column: Volume
+paths:
+  artifacts: artifacts/forecasting
+  model_cache: .cache/chronos
+runtime:
+  cpu_threads: 2

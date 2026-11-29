@@ -1,0 +1,47 @@
+[project]
+name = "brvm-market-forecasting"
+version = "0.1.0"
+description = "Financial time series analysis and forecasting for the BRVM"
+authors = [{name = "Manda Surel", email = "125080872+Manda404@users.noreply.github.com"}]
+readme = "README.md"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "pandas>=2.2,<3.0",
+    "streamlit (>=1.50,<2)",
+    "plotly (>=6,<7)",
+    "statsmodels (>=0.14,<0.15)",
+    "numpy (>=2,<3)",
+    "catboost (>=1.2.8,<2)",
+    "chronos-forecasting (>=2,<3)",
+    "torch (>=2.2,<3)",
+    "pyyaml (>=6,<7)",
+    "loguru (>=0.7,<1)",
+]
+
+[tool.poetry]
+package-mode = false
+
+[tool.poetry.group.dev]
+optional = true
+
+[tool.poetry.group.dev.dependencies]
+black = ">=25,<27"
+ruff = ">=0.12,<1"
+
+
+[tool.black]
+line-length = 88
+target-version = ["py312"]
+force-exclude = '/(version|\.venv|\.cache)/'
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+extend-exclude = ["version", ".venv", ".cache", "artifacts"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "D1", "D2", "D300", "D400"]
+ignore = ["D203", "D213"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["D"]

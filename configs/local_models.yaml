@@ -1,0 +1,3 @@
+# Exemple reproductible sans téléchargement de poids externes.
+chronos:
+  enabled: false
